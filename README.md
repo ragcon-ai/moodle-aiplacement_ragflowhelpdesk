@@ -17,7 +17,7 @@ the suite.
   source links and the secure file proxy.
 * **Private mode** and drawer controls: start a new conversation, a new private conversation, or delete all
   memories about you.
-* Stores **no personal data of its own**; with long-term memory on, per-user facts are kept in RAGflow and
+* Stores **no personal data in Moodle itself**; with long-term memory on, per-user facts are kept in RAGflow and
   cleared with the user's data.
 
 ## Requirements ##
@@ -48,7 +48,8 @@ Full setup and usage documentation: <https://docs.ragcon.ai/moodle-ragflow/plugi
 
 ## Privacy and GDPR ##
 
-* Implements the **Moodle Privacy API**: the placement stores **no personal data of its own**.
+* Implements the **Moodle Privacy API**: the placement itself stores **no personal data in Moodle**. With
+  the optional **RAGflow Dashboard** or the Moodle log option, usage entries that name the user are stored there.
 * Help questions are sent to RAGflow through the **RAGflow AI provider** (`aiprovider_ragflow`), which owns
   the data-processing and GDPR handling — see that plugin's *Privacy* section. For **long-term memory**,
   create the RAGflow memory as a **RAW** memory (currently the only supported type). RAGflow can be
@@ -74,6 +75,11 @@ Professional support and web hosting for RAGflow + Moodle are available from **R
 * RAGflow — <https://ragflow.io>
 
 ## Changelog ##
+
+### 0.7.2 ###
+
+* **Documentation.** The privacy section names the optional dashboard and Moodle log entries. Update together
+  with the RAGflow provider 0.7.2, which contains security improvements for this plugin.
 
 ### 0.7.1 ###
 
